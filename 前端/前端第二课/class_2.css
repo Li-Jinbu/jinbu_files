@@ -1,0 +1,65 @@
+*
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body
+{
+    width: 100%;
+    height: 100%;
+    background-color: antiquewhite;
+}
+html{
+    width: 100%;
+    height: 100%;
+}
+
+.container{
+    width: 100%;
+    height: 100%;
+    background-color: rgb(167, 167, 167);
+    flex-direction: row;
+}
+
+.nav-container{
+    width: 20%;
+    height: 100%;
+    background-color: rgb(131, 255, 29);
+}
+
+.content-container{
+    background-color: rgb(125, 94, 53);
+    height: 100%;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.label-container{
+    background-color: black;
+    height: 10%;
+}
+.info-container{
+    background-color: aqua;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.filter-container{
+    background-color: bisque;
+    height: 10%;
+}
+
+.card-container{
+    background-color: blue;
+    flex: 1;
+}
+
+.pagination-container{
+    background-color: red;
+    height: 10px;
+}

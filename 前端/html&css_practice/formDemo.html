@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <link rel="stylesheet" type="text/css" href="css/formStyle.css">
+</head>
+
+<body>
+<form action="register" method="post">
+    <span>姓名</span>
+    <!-- ********* 练习八：添加“姓名”输入框 ********* -->
+    <!-- ========= Begin ========= -->
+    <input type="text" name="username"><br>
+    <!-- ========= End ========= -->
+
+    <span>年龄</span>
+    <!-- ********* 练习九：添加“年龄”输入框 ********* -->
+    <!-- ========= Begin ========= -->
+    <input type="number" name="age"><br>
+    <!-- ========= End ========= -->
+
+    <span>性别</span>
+    <!-- ********* 练习十：添加“性别”下拉列表 ********* -->
+    <!-- ========= Begin ========= -->
+    <select name="gender">
+        <option value="男">男</option>
+        <option value="女">女</option>
+    </select><br>
+    <!-- ========= End ========= -->
+
+    <span>专业</span>
+    <!-- ********* 练习十一：添加“专业”单选框 ********* -->
+    <!-- 包含选项：计算机科学与技术、大数据科学与技术、信息安全、软件工程 -->
+    <!-- ========= Begin ========= -->
+    <input type="radio" name="major" value="计算机科学与技术">计算机科学与技术
+    <input type="radio" name="major" value="大数据科学与技术">大数据科学与技术
+    <input type="radio" name="major" value="信息安全">信息安全
+    <input type="radio" name="major" value="软件工程">软件工程
+    <br>
+    <!-- ========= End ========= -->
+
+    <span>兴趣爱好</span>
+    <!-- ********* 练习十二：添加“兴趣爱好”多选框 ********* -->
+    <!-- 包含选项：篮球、足球、唱歌、跳舞 -->
+    <!-- ========= Begin ========= -->
+    <input type="checkbox" name="hobby" value="篮球">篮球
+    <input type="checkbox" name="hobby" value="足球">足球
+    <input type="checkbox" name="hobby" value="唱歌">唱歌
+    <input type="checkbox" name="hobby" value="跳舞">跳舞
+    <br>
+    <!-- ========= End ========= -->
+
+    <span>想说的话</span>
+    <!-- ********* 练习十三：添加“想说的话”文本域 ********* -->
+    <!-- ========= Begin ========= -->
+    <textarea name="message" rows="4" cols="40"></textarea><br>
+    <!-- ========= End ========= -->
+
+    <!-- ********* 练习十四：添加提交和清空按钮 ********* -->
+    <!-- ========= Begin ========= -->
+    <input type="submit" value="提交">
+    <input type="reset" value="清空">
+    <!-- ========= End ========= -->
+</form>
+</body>
+</html>

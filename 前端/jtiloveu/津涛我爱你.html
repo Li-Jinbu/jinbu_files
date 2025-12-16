@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我爱涛涛</title>
+    <style>
+        .one{
+            width: 1000px;
+            height: 100px;
+            margin: auto;
+        }
+        .one h1{
+            margin-left: 320px;
+        }
+        .one p{
+            margin:auto;
+            color: rgba(0, 0, 0, 0.397);
+        }
+        .two{
+            margin: auto;
+            margin-top: 30px;
+            margin-bottom: 30px;
+            width: 300px;
+            height: 100px;
+        }
+        .two h2{
+            text-align: center;
+            padding-top: 30px;
+        }
+        .why{
+            background-color: white;
+            font-size: 0;
+        }
+        .why div{
+            background-color: rgb(189, 189, 189);
+            border-radius: 60px;
+            display: inline-block;
+            width: 400px;
+            height: 800px;
+            max-width:0 20px;
+            font-size: 16px;
+            transition: all 0.3s;
+        }
+
+
+
+
+
+        .three{
+            float: left;
+            margin-left: 90px;
+        }
+        .three:hover{
+            transform: scale(1.03); 
+            transform: translateY(-50px);
+            box-shadow:0 6px 12px rgba(0,0,0,0.40) ;
+            background-color: palegoldenrod;
+        }
+        .img1{
+            max-width: 50%;
+            max-height: 50%;
+            border-radius: 30%;
+            object-fit: cover;
+            margin: 20px;
+            opacity: 0;/*不透明度为0*/
+            transition: all 0.3s;
+            margin-top: 70px;
+        }
+        .img1:hover{
+            transform:translateY(-5px) ;
+            opacity: 1;
+        }
+        .img2{
+            max-width: 70%;
+            max-height: 70%;
+            border-radius: 30%;
+            object-fit: cover;
+            margin: 20px;
+            opacity: 0;/*不透明度为0 */
+            transition: all 0.3s;
+            margin-left: 55px;
+            margin-top: 50px;
+        }
+        .img2:hover{
+            transform:translateY(-5px) ;
+            opacity: 1;
+        }
+        .three .cat{
+            display: inline-block;
+            width: 130px;
+            height: 130px;
+            border-radius: 10%;
+            transition: all 0.3s;
+            opacity: 0;
+            margin-left: 10px;
+            transform: scale(0.95);
+        }
+        .three:hover .cat{
+            transform:translateY(-5px) ;
+            opacity: 1;
+            transform: scale(1.05);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+        .three .cat1{
+            display: inline-block;
+            width: 130px;
+            height: 130px;
+            border-radius: 10%;
+            transition: all 0.3s;
+            opacity: 0;
+            margin-left: 60px;
+            transform: scale(0.95);
+
+        }
+        .three:hover .cat1{
+            transform:translateY(-5px) ;
+            opacity: 1;
+            transform: scale(1.05);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+        .three .img4{
+            max-width: 70%;
+            max-height: 70%;
+            border-radius: 30%;
+            object-fit: cover;
+            margin-left: 20px;
+            opacity: 0;/*不透明度为0 */
+            transition: all 0.3s;
+            margin-left: 55px;
+        }
+        .img4:hover{
+            transform:translateY(-5px) ;
+            opacity: 1;
+        }
+        #play1{
+            width: 200px;
+            height: 50px;
+            text-align:center;
+            font-size: 18px;
+            font-weight:bold;
+            padding-top: 20px;
+            margin-left: 100px;
+            opacity: 0;
+            background-color: white;
+            border:2px solid black;
+            cursor: pointer;
+        }
+        .three:hover #play1{
+            opacity: 1;
+        }
+        #play1:hover{
+            transform: translateY(-5px);
+            background-color: rgb(254, 207, 215);
+        }
+        #click_video{
+            width: 100%;
+            height: 100%;
+        }
+
+
+
+
+
+        .four{
+            float: left;
+            margin-left: 100px;
+            position: relative;
+        }
+        .four:hover{
+            transform: scale(1.03); 
+            transform: translateY(-50px);
+            box-shadow:0 6px 12px rgba(0,0,0,0.40);
+            background-color: palegoldenrod;
+        }
+        .four .handsome{
+            display: inline-block;
+            width: 130px;
+            height: 130px;
+            border-radius: 10%;
+            transition: all 0.3s;
+            opacity: 0;
+            margin-left: 10px;
+            transform: scale(0.95);
+        }
+        .four:hover .handsome{
+            transform:translateY(-5px) ;
+            opacity: 1;
+            transform: scale(1.05);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+        .four .handsome1{
+            display: inline-block;
+            width: 130px;
+            height: 130px;
+            border-radius: 10%;
+            transition: all 0.3s;
+            opacity: 0;
+            margin-left: 60px;
+            transform: scale(0.95);
+
+        }
+        .four:hover .handsome1{
+            transform:translateY(-5px) ;
+            opacity: 1;
+            transform: scale(1.05);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+
+        .photo1{
+            float: left;
+            max-width: 35%;
+            max-height: 35%;
+            border-radius: 30%;
+            object-fit: cover;
+            /* opacity: 0;不透明度为0 */
+            transition: all 0.3s;
+            margin-left: 55px;
+            position: relative;
+            opacity: 0;
+        }
+        .photo{
+            float: left;
+            max-width: 35%;
+            max-height: 35%;
+            border-radius: 30%;
+            object-fit: cover;
+            /* opacity: 0;不透明度为0 */
+            transition: all 0.3s;
+            position: relative;
+            transition: transform 0.5s ease;
+            opacity: 0;
+        }
+        .photo2{
+            float: left;
+            max-width: 70%;
+            max-height: 70%;
+            border-radius: 30%;
+            object-fit: cover;
+            /* opacity: 0;不透明度为0 */
+            transition: all 0.3s;
+            margin-left: 55px;
+            position: relative;
+            transition: transform 0.5s ease;
+            opacity: 0;
+        }
+        .photo:hover{
+            transform: scale(4);
+            z-index: 10;/*确保在最上层*/
+            box-shadow:0 6px 12px rgba(0,0,0,0.40) ;
+        }
+        .photo1:hover{
+            transform: scale(4);
+            z-index: 10;/*确保在最上层*/
+            box-shadow:0 6px 12px rgba(0,0,0,0.40) ;
+        }
+        .photo2:hover{
+            transform: scale(3);
+            z-index: 10;/*确保在最上层*/
+            box-shadow:0 6px 12px rgba(0,0,0,0.40) ;
+        }
+        .four:hover .photo{
+            opacity: 1;
+        }
+        .four:hover .photo1{
+            opacity: 1;
+        }
+        .four:hover .photo2{
+            opacity: 1;
+        }
+
+
+
+
+
+
+        .five:hover{
+            transform: scale(1.03); 
+            transform: translateY(-50px);
+            box-shadow:0 6px 12px rgba(0,0,0,0.40) ;
+            background-color: palegoldenrod;
+        }
+        .five{
+            float: left;
+            margin-left: 100px;
+        }
+        .three h3{
+            margin-left: 165px;
+            font-size: 30px;
+            font-family: cursive;
+            text-shadow: 2px 2px 4px rgb(108, 108, 108);
+            font-weight: 200px;
+        }
+        .four h3{
+            margin-left: 160px;
+            font-size: 30px;
+            font-family: cursive;
+            text-shadow: 2px 2px 4px rgb(108, 108, 108);
+            font-weight: 200px;
+        }
+        .five h3{
+            margin-left: 140px;
+            font-size: 30px;
+            font-family: cursive;
+            text-shadow: 2px 2px 4px rgb(108, 108, 108);
+            font-weight: 200px;
+        }
+        .five p{
+            font-size: 20px;
+            font-weight: bold;
+            margin-left: 100px;
+            text-shadow: 1px 1px 1px white;
+            opacity: 0;
+        }
+        #tit{
+            width: 200px;
+            height: 50px;
+            margin-left: 100px;
+            margin-bottom: 20px;
+            font-size: 18px;
+            font-weight: bold;
+            text-align: center;
+            padding-top: 15px;
+            background-color: white;
+            opacity: 0;
+        }
+        a.style1 {
+            text-decoration: none;
+            color: #2c7dfa;
+            background: linear-gradient(to right, #2c7dfa, #00c6ff);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent; /* 文字透明，显示渐变 */
+            padding-bottom: 2px;
+            border-bottom: 2px solid transparent;
+            transition: all 0.3s ease;
+            margin-left: 175px;
+            margin-bottom: 20px;
+            opacity: 0;
+        }
+        a.style1:hover {
+            border-bottom-color: #2c7dfa;
+            transform: translateY(-1px); /* 轻微上移 */
+            text-shadow: 0 1px 3px rgba(44, 125, 250, 0.2);
+        }
+        #play2{
+            width: 200px;
+            height: 50px;
+            text-align:center;
+            font-size: 18px;
+            font-weight:bold;
+            padding-top: 20px;
+            margin-left: 100px;
+            margin-top: 75px;
+            margin-bottom: 75px;
+            opacity: 0;
+            background-color: white;
+            border:2px solid black;
+            cursor: pointer;
+            opacity: 0;
+        }
+        .five:hover #play2{
+            opacity: 1;
+        }
+        #play2:hover{
+            transform: translateY(-5px);
+            background-color: rgb(254, 207, 215);
+        }
+        #fin{
+            width: 200px;
+            height: 200px;
+            font-size: 70px;
+            text-align: center;
+            font-weight: bolder;
+            margin-left: 100px;
+            background-color: pink;
+            opacity: 0;
+        }
+        .five:hover p{
+            opacity: 1;
+        }
+        .five:hover #tit{
+            opacity: 1;
+        }
+        .five:hover a{
+            opacity: 1;
+        }
+        .five:hover #fin{
+            opacity: 1;
+        }
+    </style>
+</head>
+<body>
+    <div class="one">
+    <h1>爱涛，是一种态度。</h1>
+    <p>作为科协的一员，中南的一员，人类的一员，对津涛不感兴趣是一件很难
+        的事，热爱，无需遮掩。热爱津涛，是我们的态度。
+    </p>
+    </div>
+    <div class="two">
+        <h2>我们为什么热爱津涛？</h2>
+    </div>
+    <video id="click_vedio" hidden>
+        <source src="./picture/唱歌.mp4" type="video/mp4">
+        <source src="./picture/唱歌.webm" type="video/webm">
+    </video> 
+    <video id="click_vedio1" hidden>
+        <source src="./picture/9.mp4" type="video/mp4">
+        <source src="./picture/9.webm" type="video/webm">
+    </video> 
+    <div class="why">
+    <div class="three">
+        <h3>歌声</h3>
+        <img src="./picture/cat.gif" class="cat1">
+        <img src="./picture/cat.gif" class="cat">
+        <img src="./picture/2.jpg" class="img2">
+        <img src="./picture/4.jpg" class="img4">
+        <div id="play1">点我欣赏涛涛歌声</div>
+    </div>
+
+
+
+    <script>
+        const trigger = document.querySelector('#play1');
+        const video = document.getElementById('click_vedio');
+        // 点击 div 显示视频并播放
+        trigger.addEventListener('click', () => {
+        video.hidden = false; // 显示视频
+        trigger.style.display = 'none'; // 隐藏触发文字
+        video.play();
+        });
+        // 视频暂停/结束时，恢复触发 div（可选）
+        video.addEventListener('pause', () => {
+        trigger.style.display = 'block';
+        video.hidden = true;
+        });
+        video.addEventListener('ended', () => {
+        trigger.style.display = 'block';
+        video.hidden = true;
+        video.currentTime = 0; // 回到视频开头
+        });
+    </script>
+
+
+    <div class="four">
+        <h3>颜值</h3>
+        <img src="./picture/帅.gif" class="handsome1">
+        <img src="./picture/帅.gif" class="handsome">
+        <img src="./picture/6.jpg" class="photo1">
+        <img src="./picture/7.jpg" class="photo">
+        <img src="./picture/8.jpg" class="photo1">
+        <img src="./picture/9.jpg" class="photo">
+        <img src="./picture/3.jpg" class="photo2">
+        <img src="./picture/GIF_20251118_190633.gif" class="photo2">
+        </div>
+    <div class="five">
+        <h3>没有理由</h3>
+        <p>喜欢jtgg需要理由吗？<br>
+        涛，伟大，无需多言</p>
+        <div id="tit">请看jtgg露面时刻!!</div><br>
+        <a href="https://cse.csu.edu.cn/info/1042/9908.htm" class="style1" target="_blank">jt1.0</a><br>
+        <a href="https://cse.csu.edu.cn/info/1042/10250.htm" class="style1" target="_blank">jt1.5</a><br>
+        <a href="https://cse.csu.edu.cn/info/1042/10750.htm" class="style1" target="_blank">jt2.0</a>
+        <div id="play2">点我欣赏涛涛独白</div>
+        <div id="fin">我爱<br>涛涛</div>
+    </div>
+        <script>
+        const trigger1 = document.querySelector('#play2');
+        const video1 = document.getElementById('click_vedio1');
+        // 点击 div 显示视频并播放
+        trigger1.addEventListener('click', () => {
+        video1.hidden = false; // 显示视频
+        trigger1.style.display = 'none'; // 隐藏触发文字
+        video1.play();
+        });
+        // 视频暂停/结束时，恢复触发 div（可选）
+        video1.addEventListener('pause', () => {
+        trigger1.style.display = 'block';
+        video1.hidden = true;
+        });
+        video1.addEventListener('ended', () => {
+        trigger1.style.display = 'block';
+        video1.hidden = true;
+        video1.currentTime = 0; // 回到视频开头
+        });
+    </script>
+</body>
+</html>
